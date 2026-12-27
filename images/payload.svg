@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480"><title>Payload interface • separation study, schematic only</title>
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#d8dfe3" stroke-width=".9"/></pattern>
+<pattern id="cut" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V7" stroke="#7c898f" stroke-width="2"/></pattern></defs>
+<rect width="800" height="480" fill="#f7f9fa"/><rect width="800" height="480" fill="url(#grid)"/>
+<style>text{font:22px monospace;fill:#24313a}path,line,circle,rect{stroke-linejoin:round}.ink{stroke:#1b2931;stroke-width:2.3;fill:white}.fine{stroke:#495c65;stroke-width:1.65;fill:none}.hint{stroke:#6e8089;stroke-width:1.55;stroke-dasharray:7 6;fill:none}.dot{fill:#f05016}.mark{fill:#c5400c;font:bold 22px monospace}</style>
+ <text x="40" y="53" class="mark">ASSEMBLED</text><text x="40" y="274" class="mark">AFTER RELEASE</text>
+ <g transform="translate(0 0)">
+ <path d="M41 100H342V116H41M41 188H342V172H41" class="ink" style="fill:url(#cut)"/>
+ <path d="M342 81V207" class="hint"/>
+ <path class="ink" style="fill:#fb6a32" transform="translate(0 0)" d="M222 124H342V102H494V186H342V164H222Z"/>
+ <path class="hint" d="M28 144H770"/>
+ <path class="fine" d="M432 131l112 -56H712"/><circle cx="432" cy="131" r="4.7" class="dot"/><text x="712" y="65" text-anchor="end">Payload</text><path class="fine" d="M157 109l74 -42H342"/><circle cx="157" cy="109" r="4.7" class="dot"/><text x="342" y="57" text-anchor="end">Support</text>
+ </g><g transform="translate(0 221)">
+ <path d="M41 100H342V116H41M41 188H342V172H41" class="ink" style="fill:url(#cut)"/>
+ <path d="M342 81V207" class="hint"/>
+ <path class="ink" style="fill:#fb6a32" transform="translate(244 0)" d="M222 124H342V102H494V186H342V164H222Z"/>
+ <path class="hint" d="M28 144H770"/>
+ <path d="M342 105V85M466 120V85M342 93H466M336 99l12 -12M460 99l12 -12" class="fine"/>
+ <text x="404" y="70" text-anchor="middle">Clearance</text>
+ </g>
+ <text x="756" y="456" text-anchor="end" style="font-size:18px">Schematic · not to scale</text></svg>
